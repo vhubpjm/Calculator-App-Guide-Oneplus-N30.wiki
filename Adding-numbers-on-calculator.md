@@ -1,7 +1,3 @@
-> **_Disclaimer: This is example task-oriented documentation and help content on GitHub Wiki for Vi's technical writing portfolio. Vi is not affiliated with Oneplus N30 in any way. This is for example purpose only. Content in this guide may be incorrect or outdated as of January 24 2024_**
-
-**Note** : To perform this task, you will need a Oneplus N30 mobile with calculator app in it.
-
 ## Table Of Contents
 
 1. [What is calculator](#what-is-calculator)
